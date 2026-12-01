@@ -3,109 +3,116 @@ button,
 input,
 textarea,
 select {
-    font-family: Palatino Linotype, Palatino, P059, Tex Gyre Pagella;
+	font-family: Palatino Linotype, Palatino, P059, Tex Gyre Pagella;
 }
 
-
-
 main {
-    width: 90%;
-    margin: auto;
-    padding-bottom: 2rem;
+	width: 90%;
+	margin: auto;
+	padding-bottom: 2rem;
 
-    flex: 1;
+	flex: 1;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    align-items: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	align-items: center;
 }
 
 footer {
-    padding: 10px;
-    font-size: 12px;
-    text-align: center;
-    background-color: lightgoldenrodyellow;
+	padding: 10px;
+	font-size: 12px;
+	text-align: center;
+	background-color: lightgoldenrodyellow;
 }
 
 
 nav {
-    color: black;
+	color: black;
 }
 
 nav ul,
 nav a {
-    list-style-type: "\1F517\FE0E\  ";
-    text-decoration: none;
-    color: red;
-    margin-top: 0px;
+	display: flex;
+	list-style-type: none;
+	text-decoration: none;
+	color: red;
+	margin-top: 0px;
+}
+
+nav ul li {
+	border: solid 1px red;
+	padding-inline: 10px;
+	padding-block: 5px;
+	margin: 2px;
 }
 
 h1,
 h2 {
-    padding: .3em .5em;
-    width: fit-content;
-    background: red;
-    color: white;
-    font-family: Garamond, Baskerville;
-    font-weight: normal;
-    font-style: italic;
+	padding: .3em .5em;
+	width: fit-content;
+	background: red;
+	color: white;
+	font-family: Garamond, Baskerville;
+	font-weight: normal;
+	font-style: italic;
 }
 
 h3,
 h4,
 h5,
 h6 {
-    color: red;
-    padding: .3em;
-    width: fit-content;
-    border: 1px solid red;
-    font-family: Libre Baskerville, Garamond, Baskerville;
-    font-weight: normal;
-    font-style: normal;
+	color: red;
+	padding: .3em;
+	width: fit-content;
+	border: 1px solid red;
+	font-family: Libre Baskerville, Garamond, Baskerville;
+	font-weight: normal;
+	font-style: normal;
 }
 
 
 button {
-    border-width: 1px;
-    border-radius: 2px;
-    background-color: lightgoldenrodyellow;
-    text-transform: uppercase;
+	border-width: 1px;
+	border-radius: 2px;
+	background-color: lightgoldenrodyellow;
+	text-transform: uppercase;
 }
 
 button:hover {
-    background-color: gold;
+	background-color: gold;
 }
 
 
 #email,
 .precio {
-    font-family: Cascadia Code, monospace;
+	font-family: Courier New, monospace;
+	font-weight: bold;
 }
 
 .precio {
-    font-size: 1.5em;
+	font-size: 1.5em;
 }
 
 #msg,
 #name {
-    font-style: italic;
+	font-style: italic;
 }
 
 .div-producto {
-    width: 333px;
-    background-color: rgb(245, 245, 245);
-    margin: 10px;
-    padding: 10px 20px;
-    border-radius: 10px;
+	width: 333px;
+	background-color: rgb(245, 245, 245);
+	margin: 10px;
+	padding: 10px 20px;
+	border-radius: 10px;
 }
 
 .imagen-producto {
-    width: 100%;
+	width: 100%;
 }
 
 .contenedor-tarjetas {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
 }
