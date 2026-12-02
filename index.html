@@ -5,7 +5,8 @@
 	<meta charset="UTF-8" />
 	<link rel="icon" type="image/svg+xml" href="./img/cart.svg">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,700;1,700&display=swap"
+		rel="stylesheet">
 
 	<!-- Nuestro CSS externo va como último link antes del title -->
 	<link rel="stylesheet" href="./css/styles.css">
@@ -13,6 +14,118 @@
 </head>
 
 <body>
+	<script>
+
+
+		let producto = {
+			nombre: "Zorrito",
+			precio: 500,
+			stock: 1,
+		};
+		let producto2 = {
+			nombre: "Paloma",
+			precio: 450000,
+			stock: 10,
+		};
+		let producto3 = {
+			nombre: "Rueda bugueada",
+			precio: .003,
+			stock: 152,
+		};
+		let catalogo = [producto, producto2, producto3];
+		console.log(catalogo)
+		console.log(catalogo[1].nombre)
+
+		let num1 = prompt("Ingresá el primer número:");
+		let num2 = prompt("Ingresá el segundo número:");
+
+		num1 = parseFloat(num1);
+		num2 = parseFloat(num2);
+
+		if (isNaN(num1) || isNaN(num2)) {
+			alert("Pone numeros gordo")
+		} else {
+			console.log("Suma: " + (num1 + num2));
+			console.log("Resta: " + (num1 - num2));
+			console.log("Multiplicación: " + (num1 * num2));
+			console.log("División: " + (num1 / num2));
+			console.log("Módulo: " + (num1 % num2));
+		}
+
+		//Clase 10
+		//Ejercicio 1
+		let nombre = "pepe", correo = "parg@mail.ar", mensaje = "GT4 is the GOAT";
+		if (nombre && correo && mensaje)
+			console.log("¡Formulario listo para enviar!");
+		else
+			console.log("¡Faltan campos!");
+		//Ejercicio 2
+		const cosas = ["Remera", "Pantalón", "Gorra", "Quesito", "Bic"];
+		for (cosa of cosas)
+			console.log(cosa);
+		console.log("Lista de productos mostrada correctamente.");
+
+		//Clase 11
+		//Ejercicio 2
+		function generarProductos() {
+			let productos = [
+				{
+					id: 1,
+					name: "Queso",
+					description: "Leche limón timepo",
+					precio: 150
+				},
+				{
+					id: 2,
+					name: "Leche",
+					description: "Vaca derretida",
+					precio: 15
+				},
+				{
+					id: 3,
+					name: "Vaca",
+					description: "Mamífero incoloro",
+					precio: 1.5
+				},
+				{
+					id: 4,
+					name: "Carne",
+					description: "Materia comestible",
+					precio: .15
+				},
+				{
+					id: 5,
+					name: "arros",
+					description: "Palito blanco",
+					precio: .015
+				}
+			];
+			return productos;
+		}
+		const cosinias = generarProductos();
+		cosinias.forEach(({ id, name, description, precio }) => {
+			console.log("ID: " + id);
+			console.log("Nombre: " + name);
+			console.log("Descripción: " + description);
+			console.log("Precio: $ " + precio);
+		});
+		const catalogoActualizado = [...cosinias,
+		{
+			id: 6,
+			name: "NASHE BARATO",
+			description: "derutermal nashardopolis a do peso",
+			precio: .004
+		}];
+		catalogoActualizado1.forEach(({ id, name, description, precio }) => {
+			console.log("ID: " + id);
+			console.log("Nombre: " + name);
+			console.log("Descripción: " + description);
+			console.log("Precio: $ " + precio);
+		});
+		//Clase 12
+		//Ejercicio 1
+
+	</script>
 	<header>
 		<h1>
 			<img id="logo" src="./img/cart.svg" height=26px alt="Logo del sitio, carrito de compras.">
@@ -41,70 +154,6 @@
 				Vendemos cosas variadas.
 			</p>
 		</section>
-
-		<h1>Productos</h1>
-		<section class="contenedor-tarjetas">
-			<div class="div-producto">
-				<h3 class="titulo-producto">Paloma</h3>
-				<img class="imagen-producto" src="./img/hato.profile0.10bpc.yuv420.avif"
-					alt="tremenda imagen de una paloma">
-				<p class="descripcion-producto">
-					Una palomita de buena calidad. Se vende por unidad. No se incluyen
-					plumas. La imagen es formato AV1, por lo que es muy ligera.
-				</p>
-				<p class="precio">$ 450.000</p>
-				<ul>
-					<li>Licencia de imagen: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
-							CC-BY-SA 4.0</a></li>
-					<li>Autor: Kaede Fujisaki (<a href="https://github.com/ledyba">@ledyba</a>)</li>
-					<li>Tomado de <a href="https://hexe.net/2017/11/27/12:27:02/">su sitio</a>.</li>
-					<li>Conversión encontrada en <a href="https://github.com/link-u/avif-sample-images">este repo</a>.
-					</li>
-				</ul>
-				<button>Añadir al carrito</button>
-			</div>
-
-			<div class="div-producto">
-				<h3 class="titulo-producto">Zorrito</h3>
-				<img class="imagen-producto" src="./img/fox.profile2.12bpc.yuv420.avif"
-					alt="zarpada imagen de estatuas coloridas de zorritos">
-				<p class="descripcion-producto">El zorro que se vende no es el azul. Tampoco se venden los dos primeros
-					rojos. No nos hacemos responsables por cualquier defecto inadvertido que pueda tener el zorro a la
-					venta. Se vende por unidad. Es parte del cimiento, traer esmeril.
-				</p>
-				<p class="precio">$ 500</p>
-				<ul>
-					<li>Licencia de imagen: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
-							CC-BY-SA 4.0</a></li>
-					<li>Autor: Kaede Fujisaki (<a href="https://github.com/ledyba">@ledyba</a>)</li>
-					<li>Tomado de <a href="https://hexe.net/2017/11/27/12:27:02/">su sitio</a>.</li>
-					<li>Conversión encontrada en <a href="https://github.com/link-u/avif-sample-images">este repo</a>.
-					</li>
-				</ul>
-				<button>Añadir al carrito</button>
-			</div>
-
-			<div class="div-producto">
-				<h3 class="titulo-producto">Rueda bugueada</h3>
-				<img class="imagen-producto" src="./img/red-at-12-oclock-with-color-profile-lossy.avif"
-					alt="tremenda imagen de una paloma">
-				<p class="descripcion-producto">qué queré se me bugeó toda la rueda gordo pero bueno mirá pesa 2,8 KB.
-					Ya se que están mal los colores dejen de mandarme mail vendo lo que vendo no bajo precio</p>
-				</p>
-				<p class="precio">$ 0,003</p>
-				<ul>
-					<li>Licencia de imagen: GNU LGPL v2.1 or 2 claused BSD License</li>
-					<li>Autor: Tony Payne <a href="mailto:tpayne@chromium.org">tpayne@chromium.org</a></li>
-					<li>Tomado de <a
-							href="https://chromium.googlesource.com/chromium/src/+/e89ab1941644ff34b262cac05f23e82b7e249377">acá</a>.
-					</li>
-					<li>Conversión encontrada en <a href="https://github.com/link-u/avif-sample-images">este repo</a>.
-					</li>
-				</ul>
-				<button>Añadir al carrito</button>
-			</div>
-		</section>
-
 
 
 		<section>
