@@ -31,7 +31,21 @@
 
 	</header>
 
-	<section class="contenedor-tarjetas">
+	<div id="carritopolis">
+		<h4 style="display: inline;">&#x1F6D2;&#xFE0E; Carrito de compras</h4><span id="contador-carrito"></span>
+
+		<div id="contenedor-carrito">
+			<!--botones agregados en js-->
+		</div>
+		<div id="acciones-carrito">
+		</div>
+		<section id="resumen-carrito">
+			<!--Aca ira el resumen del carrito-->
+		</section>
+	</div>
+
+	<section id="contenedor-tarjetas">
+		<!-- 
 		<div class="div-producto">
 			<h3 class="titulo-producto">Paloma</h3>
 			<img class="imagen-producto" src="./img/hato.profile0.10bpc.yuv420.avif"
@@ -41,8 +55,11 @@
 			<script>let boton = document.getElementById("boton-paloma");
 				boton.addEventListener("click", function () {
 					let div = document.getElementById("desc-paloma");
-					div.textContent = "Una palomita de buena calidad. Se vende por unidad. No se incluyen\
-					plumas. La imágen es formato AV1, por lo que es muy ligera.";
+					if (div.textContent)
+						div.textContent = "";
+					else
+						div.textContent = "Una palomita de buena calidad. Se vende por unidad. No se incluyen\
+						plumas. La imágen es formato AV1, por lo que es muy ligera.";
 				});
 			</script>
 			<p class="precio">$ 450.000</p>
@@ -54,7 +71,7 @@
 				<li>Conversión encontrada en <a href="https://github.com/link-u/avif-sample-images">este repo</a>.
 				</li>
 			</ul>
-			<button>Añadir al carrito</button>
+			<button id="boton-agregar">Añadir al carrito</button>
 		</div>
 
 		<div class="div-producto">
@@ -66,9 +83,12 @@
 			<script>let boton2 = document.getElementById("boton-zorro");
 				boton2.addEventListener("click", function () {
 					let div = document.getElementById("desc-zorro");
-					div.textContent = `El zorro que se vende no es el azul. Tampoco se venden los dos primeros
-				rojos. No nos hacemos responsables por cualquier defecto inadvertido que pueda tener el zorro a la
-				venta. Se vende por unidad. Es parte del cimiento, traer esmeril.`;
+					if (div.textContent)
+						div.textContent = "";
+					else
+						div.textContent = `El zorro que se vende no es el azul. Tampoco se venden los dos primeros
+						rojos. No nos hacemos responsables por cualquier defecto inadvertido que pueda tener el zorro a la
+						venta. Se vende por unidad. Es parte del cimiento, traer esmeril.`;
 				});
 			</script>
 			<p class="precio">$ 500</p>
@@ -92,8 +112,11 @@
 			<script>let boton3 = document.getElementById("boton-rueda");
 				boton3.addEventListener("click", function () {
 					let div = document.getElementById("desc-rueda");
-					div.textContent = `qué queré se me bugeó toda la rueda gordo pero bueno mirá pesa 2,8 KB.
-				Ya se que están mal los colores dejen de mandarme mail vendo lo que vendo no bajo precio`;
+					if (div.textContent)
+						div.textContent = "";
+					else
+						div.textContent = `qué queré se me bugeó toda la rueda gordo pero bueno mirá pesa 2,8 KB.
+						Ya se que están mal los colores dejen de mandarme mail vendo lo que vendo no bajo precio`;
 				});
 			</script>
 			<p class="precio">$ 0,003</p>
@@ -108,6 +131,7 @@
 			</ul>
 			<button>Añadir al carrito</button>
 		</div>
+		-->
 	</section>
 
 	<main>
@@ -117,6 +141,9 @@
 	<footer>
 		&copy 2026 CutreShop todos los derechos reservados <a href="mailto:cutre@shop.legal">cutre@shop.legal</a>
 	</footer>
+
+	<script src="./js/products.js" type="module"></script>
+	<script src="./js/carrito.js" type="module"></script>
 </body>
 
 </html>

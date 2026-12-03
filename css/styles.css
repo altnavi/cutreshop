@@ -110,8 +110,23 @@ button:hover {
 	width: 100%;
 }
 
-.contenedor-tarjetas {
+#contenedor-tarjetas {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
+}
+
+.producto-carrito {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+}
+
+.producto-carrito p {
+	margin: 0;
+}
+
+.btn-eliminar-carrito {
+	display: inline-block;
 }

@@ -1,11 +1,29 @@
-let num1 = prompt("Ingresá el primer número:");
-let num2 = prompt("Ingresá el segundo número:");
+/*document.getElementsByClassName("boton-agregar").addEventListener("click",
+	function () {
+		console.log("nashe")
+		let producto = { id: 1, nombre: "Producto 1", precio: 10 };
+		let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+		carrito.push(producto);
+		localStorage.setItem("carrito", JSON.stringify(carrito));
+		actualizarCarrito();
+	});
 
-num1 = parseFloat(num1);
-num2 = parseFloat(num2);
+function actualizarCarrito() {
+	var carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+	var listaCarrito = document.getElementById('lista-carrito');
+	listaCarrito.innerHTML = '';
+	for (var i = 0; i < carrito.length; i++) {
+		var producto = carrito[i];
+		var li = document.createElement('li');
+		li.textContent = producto.nombre + ' - $' + producto.precio;
+		listaCarrito.appendChild(li);
+	}
+}
 
-console.log("Suma: " + (num1 + num2));
-console.log("Resta: " + (num1 - num2));
-console.log("Multiplicación: " + (num1 * num2));
-console.log("División: " + (num1 / num2));
-console.log("Módulo: " + (num1 % num2));
+actualizarCarrito();
+
+let boton = document.getElementById("agregar-paloma");
+
+boton.addEventListener("click", (event) => {
+	console.log(event.currentTarget); // The button
+});*/

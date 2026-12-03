@@ -1,0 +1,23 @@
+[
+	{
+		"id": 1,
+		"nombre": "Paloma",
+		"img": "img/hato.profile0.10bpc.yuv420.avif",
+		"precio": 450000,
+		"desc": "Una palomita de buena calidad. Se vende por unidad. No se incluyen plumas. La imágen es formato AV1, por lo que es muy ligera."
+	},
+	{
+		"id": 2,
+		"nombre": "Zorrito",
+		"img": "img/fox.profile2.12bpc.yuv420.avif",
+		"precio": 500,
+		"desc": "El zorro que se vende no es el azul. Tampoco se venden los dos primeros rojos. No nos hacemos responsables por cualquier defecto inadvertido que pueda tener el zorro a la venta. Se vende por unidad. Es parte del cimiento, traer esmeril."
+	},
+	{
+		"id": 3,
+		"nombre": "Rueda bugueada",
+		"img": "img/hato.profile0.10bpc.yuv420.avif",
+		"precio": 0.003,
+		"desc": "qué queré se me bugeó toda la rueda gordo pero bueno mirá pesa 2,8 KB. Ya se que están mal los colores dejen de mandarme mail vendo lo que vendo no bajo precio"
+	}
+]
