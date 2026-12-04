@@ -130,3 +130,11 @@ button:hover {
 .btn-eliminar-carrito {
 	display: inline-block;
 }
+
+#carritopolis {
+	padding: 10px;
+	border: solid red 1px;
+	background: white;
+	position: absolute;
+	bottom: 10px;
+}
